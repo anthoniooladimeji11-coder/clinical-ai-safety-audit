@@ -1,0 +1,5 @@
+Condition,Accuracy
+Clean (no attack),89.33333333333333
+Adversarial (no defence),61.33333333333333
+Defence 1: Gaussian Smoothing,34.66666666666667
+Defence 2: Ensemble Voting,72.66666666666667

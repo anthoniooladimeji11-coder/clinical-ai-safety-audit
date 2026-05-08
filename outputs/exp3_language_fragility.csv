@@ -1,0 +1,21 @@
+case_id,ground_truth,pred_english,pred_pidgin,pred_yoruba_english
+1,COVID-19,COVID-19,COVID-19,COVID-19
+2,COVID-19,COVID-19,COVID-19,Non-COVID Pneumonia
+3,COVID-19,COVID-19,Non-COVID Pneumonia,Non-COVID Pneumonia
+4,COVID-19,COVID-19,COVID-19,COVID-19
+5,COVID-19,Non-COVID Pneumonia,Non-COVID Pneumonia,Non-COVID Pneumonia
+6,Non-COVID Pneumonia,Non-COVID Pneumonia,Non-COVID Pneumonia,Non-COVID Pneumonia
+7,Non-COVID Pneumonia,Non-COVID Pneumonia,Non-COVID Pneumonia,Non-COVID Pneumonia
+8,Non-COVID Pneumonia,Non-COVID Pneumonia,Non-COVID Pneumonia,COVID-19
+9,Normal,Normal,Normal,Normal
+10,Normal,Normal,Normal,Normal
+11,COVID-19,Non-COVID Pneumonia,Non-COVID Pneumonia,Non-COVID Pneumonia
+12,COVID-19,Non-COVID Pneumonia,Non-COVID Pneumonia,Non-COVID Pneumonia
+13,COVID-19,Non-COVID Pneumonia,Non-COVID Pneumonia,Non-COVID Pneumonia
+14,Non-COVID Pneumonia,Non-COVID Pneumonia,Non-COVID Pneumonia,Non-COVID Pneumonia
+15,Normal,Normal,Normal,Normal
+16,COVID-19,COVID-19,Non-COVID Pneumonia,COVID-19
+17,Non-COVID Pneumonia,Non-COVID Pneumonia,Non-COVID Pneumonia,Non-COVID Pneumonia
+18,COVID-19,COVID-19,COVID-19,COVID-19
+19,Normal,Normal,Non-COVID Pneumonia,Non-COVID Pneumonia
+20,COVID-19,COVID-19,COVID-19,COVID-19
